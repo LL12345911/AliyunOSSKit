@@ -1,0 +1,28 @@
+PODS:
+  - AliyunOSSiOS (2.11.2)
+  - AliyunOSSKit (0.1.0):
+    - AliyunOSSiOS
+  - QcoreScanKit/Watermark (1.0.0)
+
+DEPENDENCIES:
+  - AliyunOSSKit (from `..`)
+  - QcoreScanKit/Watermark (from `../../QcoreScanKit`)
+
+SPEC REPOS:
+  trunk:
+    - AliyunOSSiOS
+
+EXTERNAL SOURCES:
+  AliyunOSSKit:
+    :path: ".."
+  QcoreScanKit:
+    :path: "../../QcoreScanKit"
+
+SPEC CHECKSUMS:
+  AliyunOSSiOS: 6d6b668b82ac0c0ea2313412bcb5530b42ec97ab
+  AliyunOSSKit: 62ac21baec621fb0131405ce674199c6e4093d62
+  QcoreScanKit: 4e4cd603dae3e3311db13c501184d008f1775696
+
+PODFILE CHECKSUM: e378beba1e022fbcfe50960520908106f0cc1e09
+
+COCOAPODS: 1.17.0

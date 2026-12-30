@@ -1,0 +1,558 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 70;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0ECAE65BC6293927C5177234 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA73B99405BC4AA0175CB9FE /* Foundation.framework */; };
+		3202EC82C3E0DACA52FC1EBD /* Pods_AliyunOSSKitDemoTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7D459F738B2C989689D5E1D6 /* Pods_AliyunOSSKitDemoTests.framework */; };
+		3AE9D95DC8AA5BFF69F4590F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CA73B99405BC4AA0175CB9FE /* Foundation.framework */; };
+		F2667C2CD07218F3ECF1BF03 /* Pods_AliyunOSSKitDemo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = EFF8D8F9F7B0C75778F2B7C4 /* Pods_AliyunOSSKitDemo.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BBD9DED2DD6A50FC9C8C7031 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6CA7E70F94BE7885252D5A73 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = DF3EDF22C38AC3BFE577A764;
+			remoteInfo = AliyunOSSKitDemo;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		074770CCF2D65619A819E02C /* Pods-AliyunOSSKitDemoTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AliyunOSSKitDemoTests.release.xcconfig"; path = "Target Support Files/Pods-AliyunOSSKitDemoTests/Pods-AliyunOSSKitDemoTests.release.xcconfig"; sourceTree = "<group>"; };
+		225DD84A5B5E598B1980EC80 /* AliyunOSSKitDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AliyunOSSKitDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		721BBFE58583C06B570E3CED /* Pods-AliyunOSSKitDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AliyunOSSKitDemo.release.xcconfig"; path = "Target Support Files/Pods-AliyunOSSKitDemo/Pods-AliyunOSSKitDemo.release.xcconfig"; sourceTree = "<group>"; };
+		756F2557A7D3A32615DA7F37 /* AliyunOSSKitDemoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AliyunOSSKitDemoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7D459F738B2C989689D5E1D6 /* Pods_AliyunOSSKitDemoTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AliyunOSSKitDemoTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA73B99405BC4AA0175CB9FE /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		D2773827F11289EC166D5D94 /* Pods-AliyunOSSKitDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AliyunOSSKitDemo.debug.xcconfig"; path = "Target Support Files/Pods-AliyunOSSKitDemo/Pods-AliyunOSSKitDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		EFF8D8F9F7B0C75778F2B7C4 /* Pods_AliyunOSSKitDemo.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AliyunOSSKitDemo.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		F73D8669ACD455456A8239D9 /* Pods-AliyunOSSKitDemoTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AliyunOSSKitDemoTests.debug.xcconfig"; path = "Target Support Files/Pods-AliyunOSSKitDemoTests/Pods-AliyunOSSKitDemoTests.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		084FD8442502F5A99A3E986D /* DemoTests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = DemoTests; sourceTree = "<group>"; };
+		A703539308635E5E858F19F2 /* App */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = App; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3AFC15DE5AC5A6768D896536 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3AE9D95DC8AA5BFF69F4590F /* Foundation.framework in Frameworks */,
+				F2667C2CD07218F3ECF1BF03 /* Pods_AliyunOSSKitDemo.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C746B631359F8A9A6807C8C9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0ECAE65BC6293927C5177234 /* Foundation.framework in Frameworks */,
+				3202EC82C3E0DACA52FC1EBD /* Pods_AliyunOSSKitDemoTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0F53BEC04C77AAA5A98ACF57 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				225DD84A5B5E598B1980EC80 /* AliyunOSSKitDemo.app */,
+				756F2557A7D3A32615DA7F37 /* AliyunOSSKitDemoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1ADC1C179590E8ED8EFB8854 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				CA73B99405BC4AA0175CB9FE /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		A8A4BB4399BBA97ED97020CB = {
+			isa = PBXGroup;
+			children = (
+				0F53BEC04C77AAA5A98ACF57 /* Products */,
+				C31395E5BF4630A9237046D1 /* Frameworks */,
+				E24ED216EC94A82F253D1589 /* Pods */,
+				A703539308635E5E858F19F2 /* App */,
+				084FD8442502F5A99A3E986D /* DemoTests */,
+			);
+			sourceTree = "<group>";
+		};
+		C31395E5BF4630A9237046D1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1ADC1C179590E8ED8EFB8854 /* iOS */,
+				EFF8D8F9F7B0C75778F2B7C4 /* Pods_AliyunOSSKitDemo.framework */,
+				7D459F738B2C989689D5E1D6 /* Pods_AliyunOSSKitDemoTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E24ED216EC94A82F253D1589 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				721BBFE58583C06B570E3CED /* Pods-AliyunOSSKitDemo.release.xcconfig */,
+				D2773827F11289EC166D5D94 /* Pods-AliyunOSSKitDemo.debug.xcconfig */,
+				074770CCF2D65619A819E02C /* Pods-AliyunOSSKitDemoTests.release.xcconfig */,
+				F73D8669ACD455456A8239D9 /* Pods-AliyunOSSKitDemoTests.debug.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		490D930BB97824670F2623CC /* AliyunOSSKitDemoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7534E80519867EC71311B841 /* Build configuration list for PBXNativeTarget "AliyunOSSKitDemoTests" */;
+			buildPhases = (
+				6C900D1D861B471C5BE6E088 /* [CP] Check Pods Manifest.lock */,
+				271D8C201C2D11A76FA3940F /* Sources */,
+				C746B631359F8A9A6807C8C9 /* Frameworks */,
+				F6E53D9E113F61B70D053B85 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A95D3AA854AC6C35F9DF83C0 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				084FD8442502F5A99A3E986D /* DemoTests */,
+			);
+			name = AliyunOSSKitDemoTests;
+			productName = AliyunOSSKitDemoTests;
+			productReference = 756F2557A7D3A32615DA7F37 /* AliyunOSSKitDemoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		DF3EDF22C38AC3BFE577A764 /* AliyunOSSKitDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FB997C108D45F243B853779C /* Build configuration list for PBXNativeTarget "AliyunOSSKitDemo" */;
+			buildPhases = (
+				E5AA2A90FDA61A90755BCCFB /* [CP] Check Pods Manifest.lock */,
+				3DF13F8F2997A61BBD999E9E /* Sources */,
+				3AFC15DE5AC5A6768D896536 /* Frameworks */,
+				11785FBFAA9C04A58FACBBAC /* Resources */,
+				4108011609C7404C3E6057D8 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				A703539308635E5E858F19F2 /* App */,
+			);
+			name = AliyunOSSKitDemo;
+			productName = AliyunOSSKitDemo;
+			productReference = 225DD84A5B5E598B1980EC80 /* AliyunOSSKitDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6CA7E70F94BE7885252D5A73 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					DF3EDF22C38AC3BFE577A764 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = DFC93DA23E12DF104D978DA6 /* Build configuration list for PBXProject "AliyunOSSKitDemo" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A8A4BB4399BBA97ED97020CB;
+			productRefGroup = 0F53BEC04C77AAA5A98ACF57 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DF3EDF22C38AC3BFE577A764 /* AliyunOSSKitDemo */,
+				490D930BB97824670F2623CC /* AliyunOSSKitDemoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		11785FBFAA9C04A58FACBBAC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F6E53D9E113F61B70D053B85 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4108011609C7404C3E6057D8 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AliyunOSSKitDemo/Pods-AliyunOSSKitDemo-frameworks.sh",
+				"${BUILT_PRODUCTS_DIR}/AliyunOSSKit/AliyunOSSKit.framework",
+				"${BUILT_PRODUCTS_DIR}/AliyunOSSiOS/AliyunOSSiOS.framework",
+				"${BUILT_PRODUCTS_DIR}/QcoreScanKit/QcoreScanKit.framework",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputPaths = (
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/AliyunOSSKit.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/AliyunOSSiOS.framework",
+				"${TARGET_BUILD_DIR}/${FRAMEWORKS_FOLDER_PATH}/QcoreScanKit.framework",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AliyunOSSKitDemo/Pods-AliyunOSSKitDemo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6C900D1D861B471C5BE6E088 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AliyunOSSKitDemoTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E5AA2A90FDA61A90755BCCFB /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AliyunOSSKitDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		271D8C201C2D11A76FA3940F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3DF13F8F2997A61BBD999E9E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A95D3AA854AC6C35F9DF83C0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AliyunOSSKitDemo;
+			target = DF3EDF22C38AC3BFE577A764 /* AliyunOSSKitDemo */;
+			targetProxy = BBD9DED2DD6A50FC9C8C7031 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03120DAADB32E90418A288B7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 074770CCF2D65619A819E02C /* Pods-AliyunOSSKitDemoTests.release.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.carol.aliyunosskit.demo.tests;
+				PRODUCT_NAME = AliyunOSSKitDemoTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AliyunOSSKitDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AliyunOSSKitDemo";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		922BA5C053B382F286DE70CB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 721BBFE58583C06B570E3CED /* Pods-AliyunOSSKitDemo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2RLJST5GN7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AliyunOSSKitDemo;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "需要您的同意，才能访问相册并选择图片上传到阿里云 OSS";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.carol.aliyunosskit.demo;
+				PRODUCT_NAME = AliyunOSSKitDemo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B253B2ED137B3FF6E1047051 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D2773827F11289EC166D5D94 /* Pods-AliyunOSSKitDemo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 2RLJST5GN7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = AliyunOSSKitDemo;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "需要您的同意，才能访问相册并选择图片上传到阿里云 OSS";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.carol.aliyunosskit.demo;
+				PRODUCT_NAME = AliyunOSSKitDemo;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B2D2F655FB773DC7D08496DF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		F0CF92E23822A45849C704A6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F18C2B8071FEFE6C3AE04ABF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F73D8669ACD455456A8239D9 /* Pods-AliyunOSSKitDemoTests.debug.xcconfig */;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.carol.aliyunosskit.demo.tests;
+				PRODUCT_NAME = AliyunOSSKitDemoTests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AliyunOSSKitDemo.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AliyunOSSKitDemo";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7534E80519867EC71311B841 /* Build configuration list for PBXNativeTarget "AliyunOSSKitDemoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03120DAADB32E90418A288B7 /* Release */,
+				F18C2B8071FEFE6C3AE04ABF /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DFC93DA23E12DF104D978DA6 /* Build configuration list for PBXProject "AliyunOSSKitDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2D2F655FB773DC7D08496DF /* Debug */,
+				F0CF92E23822A45849C704A6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FB997C108D45F243B853779C /* Build configuration list for PBXNativeTarget "AliyunOSSKitDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				922BA5C053B382F286DE70CB /* Release */,
+				B253B2ED137B3FF6E1047051 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6CA7E70F94BE7885252D5A73 /* Project object */;
+}

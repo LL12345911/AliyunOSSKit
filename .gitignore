@@ -1,0 +1,8 @@
+.DS_Store
+xcuserdata/
+*.xcuserstate
+Pods/
+Demo/Pods/
+
+# 本地敏感配置（AccessKey 等账号凭据），禁止提交到 Git
+AliyunOSSSecrets.h
